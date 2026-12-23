@@ -1,0 +1,44 @@
+:root {
+  /* Palette — exact specification */
+  --bg-primary: #0B0B0D;
+  --bg-secondary: #151518;
+  --bg-elevated: #1B1B1F;
+  --text-primary: #F5F5F5;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --accent: #DFFE68;
+  --accent-ink: #0B0B0D;
+  --accent-soft: rgba(223, 254, 104, 0.12);
+
+  /* Architectural hairlines */
+  --border-subtle: rgba(245, 245, 245, 0.08);
+  --border-default: rgba(245, 245, 245, 0.13);
+  --border-strong: rgba(245, 245, 245, 0.24);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid sizing */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 3.75rem);
+  --section-pad: clamp(5rem, 11vh, 9.5rem);
+
+  /* Motion curves */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* Layering */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-nav: 60;
+  --z-overlay: 100;
+  --z-modal: 120;
+  --z-cursor: 200;
+}

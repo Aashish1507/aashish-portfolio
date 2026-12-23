@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-23T07:39:53.310Z",
+  "portrait": {
+    "src": "/images/profile/FB_IMG_1776000888426.jpg",
+    "filename": "FB_IMG_1776000888426.jpg",
+    "alt": "Aashish — Content Creator, Video Editor & Digital Marketing Professional"
+  },
+  "resume": {
+    "src": "/documents/Aashish_resume-5.pdf",
+    "filename": "Aashish_resume-5.pdf",
+    "sizeBytes": 134533
+  },
+  "photography": [],
+  "awards": [
+    {
+      "src": "/images/awards/InShot_20260909_072809949.jpg",
+      "filename": "InShot_20260909_072809949.jpg",
+      "title": "InShot 20260909 072809949",
+      "alt": "InShot 20260909 072809949 — Recognition received by Aashish"
+    }
+  ],
+  "analytics": [
+    {
+      "src": "/images/analytics/Screenshot_20261223_130214_Instagram.jpg",
+      "filename": "Screenshot_20261223_130214_Instagram.jpg",
+      "title": "Screenshot 20261223 130214 Instagram",
+      "alt": "Instagram insights dashboard screenshot — Screenshot 20261223 130214 Instagram"
+    }
+  ],
+  "certificates": [],
+  "projectImages": [],
+  "videos": [],
+  "counts": {
+    "totalImages": 3,
+    "photography": 0,
+    "videos": 0,
+    "awards": 1,
+    "analytics": 1,
+    "certificates": 0,
+    "projects": 0,
+    "hasPortrait": true,
+    "hasResume": true
+  }
+}
